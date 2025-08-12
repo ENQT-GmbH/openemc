@@ -1,7 +1,7 @@
 //! Interrupt handling.
 
 use cortex_m::{interrupt::free, peripheral::NVIC};
-use stm32f1::stm32f103::{Interrupt, Peripherals};
+use stm32f1::stm32f107::{Interrupt, Peripherals};
 
 use crate::pio::MaskedGpio;
 

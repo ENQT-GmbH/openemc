@@ -1,6 +1,6 @@
 //! Analog to digital converter.
 
-use stm32f1::stm32f103::{Peripherals, ADC1};
+use stm32f1::stm32f107::{Peripherals, ADC1};
 use stm32f1xx_hal::{
     adc::Adc,
     gpio::{Analog, Pin},

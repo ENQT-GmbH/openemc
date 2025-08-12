@@ -1,6 +1,6 @@
 //! Backup power domain.
 
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 static mut ACTIVE: bool = false;
 

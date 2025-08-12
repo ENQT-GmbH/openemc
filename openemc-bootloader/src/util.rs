@@ -1,7 +1,7 @@
 //! Utility functions.
 
 use cortex_m::{asm::wfi, peripheral::SCB};
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 use crate::board::Board;
 

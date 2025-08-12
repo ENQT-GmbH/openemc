@@ -1,6 +1,6 @@
 //! Watchdog driver.
 
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 static mut ENABLED: bool = false;
 

@@ -1,9 +1,11 @@
-//! STM Nucleo-F103RB evaluation board.
+//! STM STM32F105RBT6.
 //
 // OPENEMC-BOARD-VERSION: 1
+// OPENEMC-FLASH-SIZE: 131072
+// OPENEMC-RAM-SIZE: 20480
 //
 
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 use crate::{board::Board, i2c_reg_slave::I2CRegTransaction, util::delay_ms, watchdog, BoardInitResult};
 use openemc_shared::boot::{BootInfo, ResetStatus};
@@ -11,7 +13,7 @@ use openemc_shared::boot::{BootInfo, ResetStatus};
 /// I2C development mode register.
 const REG_DEVELOPMENT_MODE: u8 = 0xe0;
 
-/// STM Nucleo-F103RB evaluation board.
+/// STM STM32F105RBT6 UrbanRF board
 pub struct BoardImpl {
     development_mode: bool,
 }
@@ -25,7 +27,7 @@ impl Board for BoardImpl {
     }
 
     fn model(&self) -> &'static [u8] {
-        b"stm_nucleo_f103rb"
+        b"STM32F105RBT6"
     }
 
     fn init(&mut self, _boot_reason: u16, reset_status: ResetStatus) -> BoardInitResult {

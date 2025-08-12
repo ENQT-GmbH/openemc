@@ -1,6 +1,6 @@
 //! I2C slave polling driver.
 
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 /// I2C receiver state.
 #[derive(Clone, Copy)]

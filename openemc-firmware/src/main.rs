@@ -68,7 +68,7 @@ use core::{
 use cortex_m::{interrupt, peripheral::NVIC};
 use defmt::{unwrap, Format};
 use heapless::Vec;
-use stm32f1::stm32f103::Interrupt;
+use stm32f1::stm32f107::Interrupt;
 use stm32f1xx_hal::{
     adc::Adc, backup_domain::BackupDomain, crc::Crc, flash::FlashWriter, i2c::I2c, pac::ADC1, prelude::*,
     rcc::Clocks, watchdog::IndependentWatchdog,
@@ -220,7 +220,7 @@ pub type Instant = systick_monotonic::fugit::Instant<u64, 1, 100>;
 pub type Duration = systick_monotonic::fugit::Duration<u64, 1, 100>;
 
 /// Delay.
-pub type Delay = stm32f1xx_hal::timer::Delay<stm32f1::stm32f103::TIM4, 1000>;
+pub type Delay = stm32f1xx_hal::timer::Delay<stm32f1::stm32f107::TIM4, 1000>;
 
 /// Board.
 pub use boards::Chosen as ThisBoard;
@@ -228,7 +228,7 @@ pub use boards::Chosen as ThisBoard;
 /// IRQ state.
 pub type IrqState = irq::IrqState<{ board::PORTS }>;
 
-#[rtic::app(device = stm32f1::stm32f103, peripherals = true, dispatchers = [SPI1, SPI2, SPI3])]
+#[rtic::app(device = stm32f1::stm32f107, peripherals = true, dispatchers = [SPI1, SPI2, SPI3])]
 mod app {
     use super::*;
 

@@ -7,7 +7,7 @@
 
 use cortex_m::peripheral::SCB;
 use heapless::Vec;
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 use stm32f1xx_hal::{
     afio,
     gpio::{Edge, ExtiPin, Input, Output, Pin, PinState, PullUp, PushPull},

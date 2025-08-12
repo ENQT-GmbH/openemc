@@ -1,6 +1,6 @@
 //! CRC32 hardware calculation unit.
 
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 /// CRC32 calculator.
 ///

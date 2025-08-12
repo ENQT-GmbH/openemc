@@ -1,6 +1,6 @@
 //! Timers.
 
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 /// Basic timer 4.
 pub struct Timer4 {

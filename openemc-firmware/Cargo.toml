@@ -20,10 +20,10 @@ cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
 cortex-m-rt = { version = "0.7", features = ["device"] }
 cortex-m-rtic = "1.1"
 embedded-hal = "0.2"
-stm32f1 = { version = "0.15", features = ["stm32f103", "rt"] }
-# stm32f1xx-hal = { version = "0.10", features = ["stm32f103", "medium", "rt"] }
+stm32f1 = { version = "0.15", features = ["stm32f107", "rt"] }
+# stm32f1xx-hal = { version = "0.10", features = ["stm32f105", "medium", "rt"] }
 stm32f1xx-hal = { git = "https://github.com/surban/stm32f1xx-hal.git", branch = "i2c-reset", features = [
-    "stm32f103",
+    "stm32f105",
     "medium",
     "rt",
 ] }

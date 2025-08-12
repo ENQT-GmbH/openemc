@@ -8,7 +8,7 @@ use core::{
     sync::atomic::{AtomicBool, Ordering},
 };
 use cortex_m::peripheral::{scb::Exception, SCB};
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 use stm32f1xx_hal::{backup_domain::BackupDomain, crc::Crc, prelude::_stm32_hal_gpio_GpioExt};
 
 use crate::{backup::BackupReg, board::Board, bootloader_max_size, crc::crc32, ThisBoard};

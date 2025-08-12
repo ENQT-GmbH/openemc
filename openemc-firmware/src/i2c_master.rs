@@ -1,13 +1,9 @@
 //! I2C master.
 
 use defmt::Format;
-use stm32f1::{
-    stm32f103,
-    stm32f103::{
-        gpioa::odr::ODR0_A::{High, Low},
-        GPIOB,
-    },
-};
+use stm32f1::stm32f107::{
+        self, gpioa::odr::ODR0_A::{High, Low}, GPIOB
+    };
 use stm32f1xx_hal::{
     gpio::{Alternate, OpenDrain},
     i2c,
@@ -70,7 +66,7 @@ pub struct I2c2Gpio {
 impl I2c2Gpio {
     /// Activates temporary GPIO control over the I2C 2 SCL and SDA lines.
     pub fn new() -> Self {
-        let device = unsafe { stm32f103::Peripherals::steal() };
+        let device = unsafe { stm32f107::Peripherals::steal() };
         let gpiob = device.GPIOB;
         let saved_crh = gpiob.crh.read();
         Self { gpiob, saved_crh }

@@ -2,7 +2,7 @@
 
 use core::cell::Cell;
 use defmt::Format;
-use stm32f1::stm32f103::{rcc::bdcr::RTCSEL_A, Peripherals, RTC};
+use stm32f1::stm32f107::{rcc::bdcr::RTCSEL_A, Peripherals, RTC};
 use stm32f1xx_hal::backup_domain::BackupDomain;
 
 use crate::backup::BackupReg;

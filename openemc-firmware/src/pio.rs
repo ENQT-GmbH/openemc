@@ -1,7 +1,7 @@
 //! GPIO.
 
 use stm32f1::{
-    stm32f103::{
+    stm32f107::{
         gpioa::{crh::CRH_SPEC, crl::CRL_SPEC, idr::IDR_SPEC, odr::ODR_SPEC},
         Peripherals,
     },

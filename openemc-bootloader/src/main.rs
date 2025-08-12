@@ -45,7 +45,7 @@ use core::{cell::RefCell, ffi::c_void, mem::MaybeUninit};
 use cortex_m::peripheral::SCB;
 use cortex_m_rt::entry;
 use defmt::{unwrap, Format};
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 use crate::{
     board::Board,

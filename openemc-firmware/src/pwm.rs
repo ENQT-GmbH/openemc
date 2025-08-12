@@ -1,7 +1,7 @@
 //! Pulse-width modulation (PWM).
 
 use defmt::Format;
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 use stm32f1xx_hal::{rcc::Clocks, time::Hertz};
 
 /// Channels per timer.

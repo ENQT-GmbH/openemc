@@ -1,7 +1,7 @@
 //! Flash driver.
 
 use core::{mem::size_of, ptr};
-use stm32f1::stm32f103::Peripherals;
+use stm32f1::stm32f107::Peripherals;
 
 use openemc_shared::flash;
 

@@ -74,6 +74,7 @@ fn main() -> anyhow::Result<()> {
     let cargo = env::var("CARGO").unwrap_or_else(|_| "cargo".to_string());
 
     let bootloader_elf_gz = if !args.no_bootloader {
+        println!("board: {board}, variant: {bootloader_variant}");
         cmd!(&cargo, "build", "--release", "--no-default-features", "--features", "defmt-ringbuf")
             .current_dir(project_root().join("openemc-bootloader"))
             .env("OPENEMC_BOARD", board)

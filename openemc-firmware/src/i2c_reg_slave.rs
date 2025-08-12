@@ -2,7 +2,7 @@
 
 use core::ops::Deref;
 use heapless::Vec;
-use stm32f1::stm32f103::I2C1;
+use stm32f1::stm32f107::I2C1;
 use stm32f1xx_hal::gpio::{Alternate, OpenDrain, Pin};
 
 use crate::i2c_slave::{self, Event as I2cEvent, I2cSlave, Instance};
